@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyecto 2 — exploración, ciencia y tecnología espacial.">
+  <meta name="theme-color" content="#0F1E30">
+  <title>Proyecto 2 · Inicio</title>
+  <!-- Tipografías: puedes cambiar Montserrat en esta línea. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <!-- CABECERA: cambia el nombre, logo y enlaces aquí. -->
+  <header class="header">
+    <div class="nav-container">
+      <a class="brand" href="#inicio" aria-label="Proyecto 2, inicio">
+        <!-- Para usar tu logo, sustituye el span por:
+             <img class="brand-logo" src="assets/logo.png" alt="Tu nombre"> -->
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-name">PROYECTO 2</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="navigation" aria-label="Menú principal">
+        <a href="#inicio" class="nav-link active" aria-current="location">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#eventos" class="nav-link">Eventos</a>
+        <a href="#contacto" class="nav-link nav-contact">Contacto <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- INICIO: título, descripción y llamadas a la acción. -->
+    <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="indicator"></span> Ciencia · Tecnología · Espacio</p>
+          <h1 id="titulo-principal">Explora<br>más <span>allá.</span></h1>
+          <p class="hero-description">Un espacio para transformar la curiosidad en conocimiento, colaboración y nuevas posibilidades.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#nosotros">Conócenos <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <a href="#nosotros" class="scroll-link"><span class="scroll-line"></span> Descubre más</a>
+      </div>
+    </section>
+
+    <!-- NOSOTROS: misión, visión e información general. -->
+    <section id="nosotros" class="section about" aria-labelledby="titulo-nosotros">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow section-label"><span class="indicator"></span> Nosotros</p>
+          <h2 id="titulo-nosotros">Una nueva perspectiva <span>del espacio.</span></h2>
+        </div>
+        <div class="about-content">
+          <p>Somos un proyecto que busca acercar la ciencia y la tecnología espacial a quienes tienen la curiosidad de comprender y explorar el universo.</p>
+          <p class="muted">Aquí puedes presentar el origen del proyecto, el equipo y sus principales objetivos.</p>
+          <div class="value-grid">
+            <article>
+              <h3>Misión</h3>
+              <p>Describe el propósito principal y aquello que quieres impulsar con el proyecto.</p>
+            </article>
+            <article>
+              <h3>Visión</h3>
+              <p>Describe el futuro que busca construir tu organización o iniciativa.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS: duplica un article.project-card para agregar otro.
+         Usa los atributos data-category para que funcionen los filtros. -->
+    <section id="proyectos" class="section projects" aria-labelledby="titulo-proyectos">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow section-label"><span class="indicator"></span> Proyectos</p>
+            <h2 id="titulo-proyectos">Ideas en <span>órbita.</span></h2>
+          </div>
+          <p class="section-description">Explora las iniciativas de investigación, formación y divulgación.</p>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filtrar proyectos">
+          <button type="button" class="filter active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filter" data-filter="investigacion" aria-pressed="false">Investigación</button>
+          <button type="button" class="filter" data-filter="educacion" aria-pressed="false">Educación</button>
+          <button type="button" class="filter" data-filter="divulgacion" aria-pressed="false">Divulgación</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="investigacion">
+            <div class="card-visual visual-one" aria-hidden="true"><div class="orb orb-one"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div></div>
+            <div class="card-content">
+              <p class="category">Investigación</p>
+              <h3>Proyecto de investigación</h3>
+              <p>Agrega aquí el nombre y la descripción de una iniciativa de investigación.</p>
+              <details>
+                <summary>Ver detalles</summary>
+                <p>Escribe información sobre los objetivos, el equipo y el avance de este proyecto.</p>
+              </details>
+            </div>
+          </article>
+          <article class="project-card" data-category="educacion">
+            <div class="card-visual visual-two" aria-hidden="true"><div class="orb orb-two"></div><div class="orbit orbit-three"></div><div class="orbit orbit-four"></div></div>
+            <div class="card-content">
+              <p class="category">Educación</p>
+              <h3>Formación espacial</h3>
+              <p>Presenta los programas de aprendizaje, talleres o recursos educativos.</p>
+              <details>
+                <summary>Ver detalles</summary>
+                <p>Agrega contenido sobre las actividades, metodología y personas participantes.</p>
+              </details>
+            </div>
+          </article>
+          <article class="project-card" data-category="divulgacion">
+            <div class="card-visual visual-three" aria-hidden="true"><div class="orb orb-three"></div><div class="orbit orbit-five"></div><div class="orbit orbit-six"></div></div>
+            <div class="card-content">
+              <p class="category">Divulgación</p>
+              <h3>Ciencia para todos</h3>
+              <p>Incorpora aquí tus iniciativas de comunicación y divulgación científica.</p>
+              <details>
+                <summary>Ver detalles</summary>
+                <p>Describe cómo se comparte el conocimiento con la comunidad.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- EVENTOS: sustituye los datos de ejemplo por tus fechas reales.
+         Puedes duplicar cada article.event-item para añadir eventos. -->
+    <section id="eventos" class="section events" aria-labelledby="titulo-eventos">
+      <div class="container two-col event-layout">
+        <div>
+          <p class="eyebrow section-label"><span class="indicator"></span> Eventos</p>
+          <h2 id="titulo-eventos">Próximos <span>encuentros.</span></h2>
+          <p class="section-description">Conferencias, talleres y actividades para aprender y compartir ideas.</p>
+        </div>
+        <div class="event-list">
+          <article class="event-item">
+            <div class="event-date"><span>—</span><small>Fecha por definir</small></div>
+            <div class="event-info"><p class="category">Conferencia</p><h3>Nombre del evento</h3><p>Agrega el lugar, horario y detalles del encuentro.</p></div>
+          </article>
+          <article class="event-item">
+            <div class="event-date"><span>—</span><small>Fecha por definir</small></div>
+            <div class="event-info"><p class="category">Taller</p><h3>Nombre de la actividad</h3><p>Agrega aquí la información y el enlace de inscripción.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO: sustituye los textos y añade enlaces auténticos cuando estén listos. -->
+    <section id="contacto" class="section contact" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow section-label"><span class="indicator"></span> Contacto</p>
+            <h2 id="titulo-contacto">Construyamos<br><span>el futuro.</span></h2>
+            <p>¿Tienes una propuesta, quieres colaborar o saber más? Este es el espacio para conectar.</p>
+          </div>
+          <div class="contact-details">
+            <div><small>Correo electrónico</small><p>Por definir</p><!-- Ejemplo: <a href="mailto:correo@dominio.com">correo@dominio.com</a> --></div>
+            <div><small>Redes sociales</small><p>Por definir</p><!-- Ejemplo: <a href="https://instagram.com/TU_USUARIO">Instagram</a> --></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-name">PROYECTO 2</span></a>
+      <p>© <span id="year">2026</span> Proyecto 2.</p>
+      <a class="back-top" href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
